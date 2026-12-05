@@ -1,5 +1,19 @@
 # law-topic-selection · 中文法学论文选题技能
 
+[![License: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
+[![Journals](https://img.shields.io/badge/法学期刊-13%20种-blue.svg)](#数据规模)
+[![Topic Cards](https://img.shields.io/badge/选题卡-12503%20张-orange.svg)](#数据规模)
+[![Coverage](https://img.shields.io/badge/年份-2016--2026-lightgrey.svg)](#数据规模)
+
+> **English**: A corpus-grounded skill for Chinese legal scholarship topic selection.
+> It ships **12,503 structured "topic cards"** distilled from **13 leading Chinese law journals (2016–2026)**,
+> with per-journal baselines and preference profiles. Two core functions:
+> **topic generation** (seven analytical lenses → 5–8 candidates with novelty/crowding signals) and
+> **topic evaluation** (an 8-part rubric: feasibility score, problem diagnosis, five improved variants,
+> argument roadmap, verification checklist, five challenges, and a reading list).
+> Topic ≠ title: every card binds title + abstract + keywords into three layers (textual / categorical / audit)
+> with per-field confidence. Raw bibliographic entries are not redistributed; code is MIT-licensed, data is research-only.
+
 一个基于真实期刊语料的法学论文**选题生成 + 选题评析**技能（Kimi / Claude Code 等 Agent 的 SKILL 包）。
 不做法律咨询、文书起草、案例分析代理，不产出论文正文——只解决写作之前的第一步：**选什么题、这个题值不值得写**。
 
